@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>For Mohammed ❤️</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <!-- simple cartoon girl (SVG) -->
+    <div class="girl" id="girl">
+      <!-- speech bubble -->
+      <div class="bubble" id="bubble">Hi Mohammed 👋</div>
+      <!-- svg face -->
+      <svg viewBox="0 0 120 120" class="avatar" aria-hidden="true">
+        <circle cx="60" cy="60" r="56" fill="#FFEFD5" stroke="#E6B89C" stroke-width="2"/>
+        <ellipse cx="60" cy="75" rx="20" ry="12" fill="#000"/>
+        <circle cx="45" cy="55" r="6" fill="#000"/>
+        <circle cx="75" cy="55" r="6" fill="#000"/>
+        <path d="M40 85 Q60 95 80 85" stroke="#A64B3C" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M25 48 Q30 30 60 35 Q90 30 95 48" fill="#8FBFDE"/>
+      </svg>
+    </div>
+
+    <!-- main controls -->
+    <div class="card" id="card">
+      <h1>For Mohammed</h1>
+      <p>There's a little surprise waiting for you — do you want to open it?</p>
+      <div class="buttons">
+        <button id="openBtn">Open it</button>
+        <button id="noOpenBtn" class="secondary">Don't open</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- modal / message -->
+  <div class="overlay hidden" id="overlay">
+    <div class="modal" id="modal">
+      <button class="close" id="closeModal">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- area for falling petals/hearts -->
+  <div id="fallArea" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
